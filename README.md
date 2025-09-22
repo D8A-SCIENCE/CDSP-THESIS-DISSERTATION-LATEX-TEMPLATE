@@ -1,4 +1,4 @@
-# TeX Template of Physical Standards for Theses & Dissertations for College of William & Mary, Arts & Sciences
+# TeX Template of Physical Standards for Theses & Dissertations for College of William & Mary, School of Computing, Data Sciences & Physics
 
 This directory contains a collection of template files that can be used with
 LaTeX to produce a PhD dissertation that conforms pretty closely to the W&M
@@ -48,6 +48,10 @@ http://www.wm.edu/as/graduate/studentresources/thesis-dissertations/physicalstan
 
 - [Ezekiel Wertz](https://github.com/zwertz)
 > Updated 2/24 to include branding change from "College of William \& Mary" > to "William \& Mary". >Minor changes based on recommendations from OGS on  physical standards.
+
+- [Dan Runfola](https://github.com/DanRunfola)
+> Updated 9/2025 With Trey Mayo, updated to conform to standards of new School of Computing, Data Sciences & Physics, made more generic for use across Departments therein.
+> Should now be able to clone and compile directly into Overleaf without errors.
 
 ## Usage
 
