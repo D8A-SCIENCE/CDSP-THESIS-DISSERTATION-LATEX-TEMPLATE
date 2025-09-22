@@ -122,13 +122,10 @@ Let's combine efforts - long live this template !
 
 ## Font problem
 
-According to the latest feedback from Office of Graduate Studies, Arts and Sciences, accepted
-font is either **Arial** or **Computer Modern**.
-
 Given that Arial is a commericial font, not available to all platforms (e.g., Linux), we recommand
 to use Computer Modern (which is defined as default in `wmthesis.cls`).
 
-However, you can follow the instrcutures below to setup Arial if you like to use Arial font for you thesis/dissertation.
+However, you can follow the instructions below to setup Arial if you like to use Arial font for you thesis/dissertation.
 
 ### Ways of install Arial font
 
